@@ -1,0 +1,26 @@
+# Keep admin architecture docs, diagrams & server reset scripts local-only (not pushed to public skill repo)
+/DEC13_RESET_IMPLEMENTATION_PLAN.md
+/IMPLEMENTATION_CHECKLIST.md
+/MASTER_SYSTEM_SETUP.md
+/NETWORK_ARCHITECTURE.md
+/PROFESSOR_PROPOSAL_REPORT.md
+/diagram.html
+/physical-network-diagram.svg
+/scripts/
+/assets/
+
+# Never commit user lists, generated QNAP bulk-import password CSVs, or keys
+*.csv
+members.txt
+*users*.txt
+*password*
+*secret*
+.env
+.env.*
+*.pem
+*.key
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
